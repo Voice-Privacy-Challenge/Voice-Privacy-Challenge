@@ -1,4 +1,4 @@
-- **15.12.2026** The [evaluation plan](https://www.voiceprivacychallenge.org/attacker2027/docs/IS2027_attacker_challenge_16dec2026.pdf) of the Second VoicePrivacy Attacker Challenge has been released, together with the data, baselines and evaluation software
+- **15.12.2026** Release of [The Second VoicePrivacy Attacker Challenge Evaluation Plan: Multimodal Attacks on Multilingual Voice Anonymization](https://www.voiceprivacychallenge.org/attacker2027/docs/IS2027_attacker_challenge_16dec2026.pdf), together with the data, baselines and evaluation software
 - **08.12.2026** The [Second VoicePrivacy Attacker Challenge](https://www.voiceprivacychallenge.org/attacker2027/) has been accepted as a challenge at [Interspeech 2027](https://interspeech2027.org/)
 - **09.12.2026** [SPSC 2026 proceedings](https://www.isca-archive.org/spsc_2026).
 - **15.09.2026** Extended deadline for submitting camera-ready papers to SPSC 2026.
